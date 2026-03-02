@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background-color: rgb(26, 71, 130);
+    color: rgb(255, 255, 255);
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header{
+    z-index: 1000;
+    top: 0;
+    position: sticky;
+}
+.header{
+    background-color: rgb(27, 52, 85);   
+    padding: 10px 10px;
+}
+.header .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    gap: 20px;
+    position:absolute;
+    right: 100px;
+    margin-top: 50px;
+    top: 15px;
+}
+.menu a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+.menu a:hover{
+    color: rgb(171, 171, 255);
+}
+.menu2{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    gap: 20px;
+    position:absolute;
+    right: 20px;
+    margin-top: 50px;
+    top: 15px;
+}
+.menu2 a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+.menu2 a:hover{
+    color: rgb(255, 171, 188);
+}
+.logo-container {
+    display: flex;
+    align-items: center; 
+    gap: 15px; 
+}
+.logo img {
+    height:130px;
+    width:100px;
+}
+.site-title {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    margin: 0; 
+}
+
+
+/*======== HERO ==========*/
+
+.hero{
+    background-color:rgb(22, 42, 69);
+    color: rgb(217, 236, 255);
+    text-align: center;
+    padding: 60px 20px;
+}
+.title{
+    margin-bottom: 10px;
+}
+/*======== SECTION =======*/
+section{
+    padding: 50px 20px;
+    text-align: center;
+}
+/*======== CARDS ===========*/
+
+.product-card {
+    border: 2px none;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 2px 2px 10px rgba(30, 12, 62, 0.566);
+    background-color: #337ad6;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 130px;
+    margin-bottom: 10px;
+}
+
+/*======== PORQUE JOGAR =======*/
+#jogar{
+    background-color:rgb(91, 151, 230) ;
+    color: rgb(37, 37, 43);
+}
+
+/*======== FOOTER =======*/
+.footer {
+    background-color: rgb(33, 38, 45);
+    color: aliceblue;
+    text-align: center;
+    padding: 15px;
+}
